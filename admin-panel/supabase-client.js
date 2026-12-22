@@ -1,7 +1,7 @@
 // Live Supabase REST Client for Royal Battleground Admin Panel
 window.SupabaseClient = {
   URL: "https://eavxpbshjdnjalufsdjc.supabase.co",
-  KEY: "sb_publishable_fgZQHlVrVFs6IER0649aqQ_tHHXJMcc",
+  KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVhdnhwYnNoamRuamFsdWZzZGpjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5Mjg2MTksImV4cCI6MjExMzUwNDYxOX0.NBkOXWYG5fGfOPAXZZsite-DKoXY6fldwh88QRG6gcQ",
 
   async loadConfig() {
     try {

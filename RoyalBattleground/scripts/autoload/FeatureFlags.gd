@@ -5,7 +5,7 @@ extends Node
 signal flags_updated
 
 const SUPABASE_URL := "https://eavxpbshjdnjalufsdjc.supabase.co"
-const SUPABASE_KEY := "sb_publishable_fgZQHlVrVFs6IER0649aqQ_tHHXJMcc"
+const SUPABASE_KEY := "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVhdnhwYnNoamRuamFsdWZzZGpjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5Mjg2MTksImV4cCI6MjExMzUwNDYxOX0.NBkOXWYG5fGfOPAXZZsite-DKoXY6fldwh88QRG6gcQ"
 
 func _ready() -> void:
 	sync_from_supabase()
