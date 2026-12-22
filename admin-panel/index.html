@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Battleground — Admin Control Panel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Login Gate -->
+  <div id="loginGate" class="login-gate">
+    <div class="login-card">
+      <h1>🛡️ Royal Battleground</h1>
+      <p class="muted">Admin Control Panel • Developer by Saddam</p>
+      <input id="adminPin" type="password" placeholder="Enter Admin PIN (Default: 1234)" />
+      <button id="loginBtn" class="btn-primary">Unlock Admin Panel</button>
+      <p id="loginErr" class="error-text"></p>
+    </div>
+  </div>
+
+  <!-- Main Dashboard -->
+  <div id="dashboard" class="dashboard hidden">
+    <header class="topbar">
+      <div>
+        <h2>🎮 Royal Battleground — Admin Panel</h2>
+        <span class="badge">Live Remote Control • Developer by Saddam</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="exportConfigBtn" class="btn-secondary">📋 Export Config JSON</button>
+        <button id="logoutBtn" class="btn-danger">🔒 Lock</button>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="features">🎛️ Features (ON/OFF)</button>
+      <button class="tab-btn" data-tab="matches">📊 Live Matches</button>
+      <button class="tab-btn" data-tab="ads">📢 Ads &amp; Founder Photo</button>
+      <button class="tab-btn" data-tab="security">🛡️ Security &amp; Gifts</button>
+    </nav>
+
+    <main>
+      <section id="tab-features" class="tab-panel active"></section>
+      <section id="tab-matches" class="tab-panel"></section>
+      <section id="tab-ads" class="tab-panel"></section>
+      <section id="tab-security" class="tab-panel"></section>
+    </main>
+  </div>
+
+  <script src="supabase-client.js"></script>
+  <script src="features.js"></script>
+  <script src="matches.js"></script>
+  <script src="ads.js"></script>
+  <script src="security.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

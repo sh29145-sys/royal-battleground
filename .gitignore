@@ -1,0 +1,4 @@
+RoyalBattleground/.godot/
+server/remote_config.json
+*.tmp
+*.log

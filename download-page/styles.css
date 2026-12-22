@@ -1,0 +1,12 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin: 0; background: radial-gradient(circle at top, #1b2434, #0a0d12); color: #f8fafc; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 18px; }
+.container { width: 100%; max-width: 460px; }
+.hero-card { background: #131922; border: 1px solid #283347; border-radius: 20px; padding: 28px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,0.45); }
+.pill { display: inline-block; background: #f59e0b22; color: #fbbf24; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+h1 { margin: 0 0 8px; font-size: 28px; }
+.subtitle { color: #94a3b8; font-size: 14px; line-height: 1.5; margin-bottom: 22px; }
+.download-btn { display: block; width: 100%; background: linear-gradient(135deg, #f59e0b, #ea580c); color: #0b0e13; text-decoration: none; font-weight: 800; font-size: 17px; padding: 15px; border-radius: 14px; }
+.status { font-size: 13px; color: #4ade80; min-height: 20px; margin-top: 10px; }
+.steps { text-align: left; background: #0e131a; border: 1px solid #222c3d; border-radius: 14px; padding: 16px; margin-top: 18px; }
+.steps h3 { margin: 0 0 8px; font-size: 15px; }
+.steps ol { margin: 0; padding-left: 18px; color: #cbd5e1; font-size: 13px; line-height: 1.6; }
